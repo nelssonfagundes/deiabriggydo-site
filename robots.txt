@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deiabriggydo.com.br/sitemap.xml
